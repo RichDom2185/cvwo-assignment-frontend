@@ -1995,9 +1995,9 @@ react-is@^16.13.1:
   integrity sha512-24e6ynE2H+OKt4kqsOvNd8kBpV65zoxbA4BVsEOB3ARVWQki/DHzaUoC5KuON/BiccDaCCTZBuOcfZs70kR8bQ==
 
 react-router@^8.0.0:
-  version "8.5.4"
-  resolved "https://registry.yarnpkg.com/react-router/-/react-router-8.5.4.tgz#c06f0817f62462891bbc011e66d75e18e2815556"
-  integrity sha512-3ZBpdF373JnGSbLLCleX0lLtBlazee2wglvSiyA1R0WARYs/hXHgWpkvkPBaysDYXnAYtRoaOsZtrwAV5SrQlQ==
+  version "8.5.5"
+  resolved "https://registry.yarnpkg.com/react-router/-/react-router-8.5.5.tgz#72caa2184556929b931046ed4223eaa81294ce84"
+  integrity sha512-32uuYM/Yc647w2J5x/nbT+WNZbdoqGdUegH0Pg51nXEGdrt5VppHQzQ1V4cACcFMpdf00ohQw16eCGZwpJvATg==
   dependencies:
     "@remix-run/route-pattern" "^0.22.1"
     cookie-es "^3.1.1"
